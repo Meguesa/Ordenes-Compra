@@ -364,7 +364,7 @@ $todayDisplay = (new DateTimeImmutable('now', new DateTimeZone('America/Monterre
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>Nueva Orden | Jardines de Juan Pablo</title>
-  <link rel="stylesheet" href="styles.css?v=20261207-jdjp-ui-v1">
+  <link rel="stylesheet" href="styles.css?v=20261207-jdjp-ui-v2">
 </head>
 <body class="odc-new-page">
 <header class="tool-header">
@@ -380,7 +380,7 @@ $todayDisplay = (new DateTimeImmutable('now', new DateTimeZone('America/Monterre
     <div class="tool-header-context">Captura y generación de órdenes de compra</div>
 
     <div class="tool-header-actions">
-      <a class="header-action jdjp-portal-link" href="/" aria-label="Regresar al portal"><span class="jdjp-portal-full">Regresar al portal</span><span class="jdjp-portal-short" aria-hidden="true">Portal</span></a>
+      <a class="header-action jdjp-portal-link" href="/" aria-label="Regresar al portal" title="Regresar al portal"><svg class="jdjp-portal-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 10.5 12 3l9 7.5M5.5 9.5V21h13V9.5M9.5 21v-7h5v7"></path></svg><span class="jdjp-portal-label" aria-hidden="true">Portal</span></a>
       <details class="account-menu">
         <summary class="account-trigger" aria-label="Abrir menú de usuario" title="<?= $name ?>">
           <svg viewBox="0 0 24 24" aria-hidden="true">
