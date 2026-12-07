@@ -677,3 +677,26 @@ button{cursor:pointer}
   #quoteScanReview .quote-scan-mobile-caption{display:block;font-size:10px;color:var(--jp-muted)}
   #quoteScanApply{width:100%}
 }
+
+.odc-form { grid-template-columns: minmax(0, 1fr); }
+.odc-form > *, .items-wrap, .form-grid > * { min-width: 0; }
+.odc-form input[type="file"] { max-width: 100%; }
+.odc-return { margin-bottom: 12px; }
+@media (max-width: 720px) {
+  .tool-header-actions .header-action, .odc-return .header-action {
+    display: inline-flex;
+    padding: 0 9px;
+    font-size: 12px;
+  }
+  .odc-form .banner-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+.tool-header .tool-logo { width: 52px; height: 52px; flex: 0 0 52px; }
+.tool-header-actions .header-action:focus-visible { outline: 3px solid #225b8a; outline-offset: 2px; }
+@media (max-width: 720px) {
+  .tool-header .tool-logo { width: 36px; height: 36px; flex-basis: 36px; }
+}
+@media (max-width: 720px) {
+  .tax-row.discount-tax-row { flex-direction: column; align-items: stretch; }
+  .tax-row .discount-control { display: grid; min-width: 0; }
+}
