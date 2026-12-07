@@ -700,3 +700,24 @@ button{cursor:pointer}
   .tax-row.discount-tax-row { flex-direction: column; align-items: stretch; }
   .tax-row .discount-control { display: grid; min-width: 0; }
 }
+
+/* JdJP UI v1: acceso al portal y regreso al módulo, sin ocultarlos en móvil. */
+.tool-header .jdjp-portal-short{display:none}
+.tool-header .jdjp-portal-link,.tool-header .account-trigger,.odc-return .header-action{min-height:44px;min-width:44px}
+.tool-header .jdjp-portal-link,.tool-header .account-trigger{flex:none}
+.tool-header .jdjp-portal-link:focus-visible,.tool-header .account-trigger:focus-visible,.odc-return .header-action:focus-visible{outline:3px solid var(--jp-blue);outline-offset:2px}
+.odc-return{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+@media(max-width:720px){
+  .tool-header .tool-header-inner{grid-template-columns:minmax(0,1fr) auto;gap:6px;min-height:76px}
+  .tool-header .tool-brand{gap:8px;min-width:0}
+  .tool-header .tool-identity{min-width:0}
+  .tool-header .tool-identity strong{font-size:18px;white-space:normal;overflow:visible;overflow-wrap:anywhere}
+  .tool-header .tool-identity span{display:none}
+  .tool-header .tool-logo{width:36px;height:36px;flex:0 0 36px}
+  .tool-header .tool-header-actions{gap:6px}
+  .tool-header .jdjp-portal-link{display:inline-flex;padding:0 9px;font-size:13px;white-space:nowrap}
+  .tool-header .jdjp-portal-full{display:none}
+  .tool-header .jdjp-portal-short{display:inline}
+  .tool-header .account-trigger{width:44px;height:44px}
+  .odc-return .header-action{display:inline-flex;white-space:normal}
+}

@@ -40,16 +40,17 @@ $mailPending=$pending && ordenes_modification_mail_pending($d['historial'],(int)
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Revisar ODC <?= htmlspecialchars((string)$d['folio'],ENT_QUOTES,'UTF-8') ?></title>
-<link rel="stylesheet" href="styles.css?v=20261009-auth-1">
+<link rel="stylesheet" href="styles.css?v=20261207-jdjp-ui-v1">
 </head>
 <body>
 <header class="tool-header"><div class="shell tool-header-inner">
   <div class="tool-brand"><img class="tool-logo" src="/mapa/assets/logo.jpg" alt="Jardines de Juan Pablo"><div class="tool-identity"><strong>Órdenes de Compra</strong><span>Portal Interno JdJP · Jardines de Juan Pablo</span></div></div>
   <div class="tool-header-context">Revisión y autorización</div>
-  <div class="tool-header-actions"><a class="header-action" href="buzon.php">Regresar al buzón</a><details class="account-menu"><summary class="account-trigger" title="<?= $name ?>"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="currentColor"/><path d="M4 20c0-4.1 3.6-6 8-6s8 1.9 8 6v1H4z" fill="currentColor"/></svg></summary><div class="account-menu-panel"><div class="account-menu-info"><strong><?= $name ?></strong><span><?= $email ?></span></div><a class="account-menu-logout" href="/logout.php">Cerrar sesión</a></div></details></div>
+  <div class="tool-header-actions"><a class="header-action jdjp-portal-link" href="/" aria-label="Regresar al portal"><span class="jdjp-portal-full">Regresar al portal</span><span class="jdjp-portal-short" aria-hidden="true">Portal</span></a><details class="account-menu"><summary class="account-trigger" aria-label="Abrir menú de usuario" title="<?= $name ?>"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4" fill="currentColor"/><path d="M4 20c0-4.1 3.6-6 8-6s8 1.9 8 6v1H4z" fill="currentColor"/></svg></summary><div class="account-menu-panel"><div class="account-menu-info"><strong><?= $name ?></strong><span><?= $email ?></span></div><a class="account-menu-logout" href="/logout.php">Cerrar sesión</a></div></details></div>
 </div></header>
 
 <main class="shell main-content review-home">
+  <nav class="odc-return" aria-label="Navegación de la herramienta"><a class="header-action" href="buzon.php">← Regresar a Buzón</a></nav>
   <section class="form-banner">
     <div><p class="eyebrow">Autorización · R<?= (int)$d['revision'] ?></p><h1>ODC <?= htmlspecialchars((string)$d['folio'],ENT_QUOTES,'UTF-8') ?></h1><p><?= htmlspecialchars((string)$d['proveedor'],ENT_QUOTES,'UTF-8') ?></p></div>
     <div class="review-status <?= strtolower((string)$d['estado']) ?>"><?= htmlspecialchars(str_replace('_',' ',(string)$d['estado']),ENT_QUOTES,'UTF-8') ?></div>

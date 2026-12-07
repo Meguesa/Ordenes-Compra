@@ -364,7 +364,7 @@ $todayDisplay = (new DateTimeImmutable('now', new DateTimeZone('America/Monterre
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#ffffff">
   <title>Nueva Orden | Jardines de Juan Pablo</title>
-  <link rel="stylesheet" href="styles.css?v=20261127-escaner-ui-1">
+  <link rel="stylesheet" href="styles.css?v=20261207-jdjp-ui-v1">
 </head>
 <body class="odc-new-page">
 <header class="tool-header">
@@ -380,7 +380,7 @@ $todayDisplay = (new DateTimeImmutable('now', new DateTimeZone('America/Monterre
     <div class="tool-header-context">Captura y generación de órdenes de compra</div>
 
     <div class="tool-header-actions">
-      <a class="header-action mobile-back-action" href="/ordenes-compra/" aria-label="Regresar a Órdenes">← Órdenes</a>
+      <a class="header-action jdjp-portal-link" href="/" aria-label="Regresar al portal"><span class="jdjp-portal-full">Regresar al portal</span><span class="jdjp-portal-short" aria-hidden="true">Portal</span></a>
       <details class="account-menu">
         <summary class="account-trigger" aria-label="Abrir menú de usuario" title="<?= $name ?>">
           <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -403,6 +403,7 @@ $todayDisplay = (new DateTimeImmutable('now', new DateTimeZone('America/Monterre
 </header>
 
 <main class="shell main-content">
+  <nav class="odc-return" aria-label="Navegación de la herramienta"><a class="header-action" href="/ordenes-compra/">← Regresar a Mis órdenes</a></nav>
   <section class="form-banner">
     <div>
       
